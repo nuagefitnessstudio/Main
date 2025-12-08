@@ -742,7 +742,7 @@ document.addEventListener('DOMContentLoaded', function(){
       • And more.
     </p>
     <div class="modal-actions">
-      <button onclick="window.open('https://apps.apple.com/app/id916224471','_blank')">Apple</button>
+      <button onclick="window.open('https://apps.apple.com/us/app/nuage-fitness-studio/id6754256169','_blank')">Apple</button>
       <button onclick="window.open('https://play.google.com/store/apps/details?id=ie.zappy.fennec.oneapp_glofox&hl=en_US','_blank')">Google</button>
     </div>
     <button class="modal-close" onclick="document.getElementById('appModal').style.display='none'">×</button>

@@ -652,7 +652,7 @@ a, button { -webkit-tap-highlight-color: transparent; }
         if (!choice) return; // cancelled
 
         if (choice.toLowerCase() === "a") {
-          window.open("https://apps.apple.com/us/app/glofox/id916224471", "_blank");
+          window.open("https://apps.apple.com/us/app/nuage-fitness-studio/id6754256169", "_blank");
         } else if (choice.toLowerCase() === "g") {
           window.open("https://play.google.com/store/apps/details?id=ie.zappy.fennec.oneapp_glofox&hl=en_US", "_blank");
         } else {
@@ -753,7 +753,7 @@ window.onclick = function(e){
       • And more.
     </p>
     <div class="modal-actions">
-      <button onclick="window.open('https://apps.apple.com/app/id916224471','_blank')">Apple</button>
+      <button onclick="window.open('https://apps.apple.com/us/app/nuage-fitness-studio/id6754256169','_blank')">Apple</button>
       <button onclick="window.open('https://play.google.com/store/apps/details?id=ie.zappy.fennec.oneapp_glofox&hl=en_US','_blank')">Google</button>
     </div>
   </div>
